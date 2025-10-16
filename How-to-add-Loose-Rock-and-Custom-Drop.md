@@ -26,3 +26,9 @@ For add new iteration, copy and paste like this :
   }
 ]
 ```
+In this json pattern :
+`base_block` represent the block who will release loose rocks
+`loose_rock_block` represent the loose rock block dropped for `base_block`
+`cobblestone_block` represent the drop with Lithofusion enchantment, if you create new cobblestone, use the modid `droptherock:<modid>_rock_cobblestone`. In this example i handed over `minecraft:end_stone` for don't create cobblestone.
+
+Launch the game
