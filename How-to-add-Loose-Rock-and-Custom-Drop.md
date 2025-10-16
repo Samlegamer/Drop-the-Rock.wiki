@@ -28,10 +28,13 @@ For add new iteration, copy and paste like this :
 ```
 In this json pattern :
 `base_block` represent the block who will release loose rocks
+
 `loose_rock_block` represent the loose rock block dropped for `base_block`
+
 `cobblestone_block` represent the drop with Lithofusion enchantment, if you create new cobblestone, use the modid `droptherock:<modid>_rock_cobblestone`. In this example i handed over `minecraft:end_stone` for don't create cobblestone.
 
 Make Ressource Pack with Json and Texture for the new Loose Rock :
+
 Blockstates `blockstates/vanilla_end_stone_loose_rock.json`
 ```
 {
@@ -64,6 +67,7 @@ Model Item `models/item/vanilla_end_stone_loose_rock.json`
 ```
 
 Texture `textures/item/vanilla_end_stone_loose_rock.png`
+
 <img width="16" height="16" alt="vanilla_end_stone_loose_rock" src="https://github.com/user-attachments/assets/d9f100cc-a59a-47fc-aeac-e16faebfb250" />
 
 Launch the game and active ressource pack custom, and it's work with Normal, Silk Touch and Lithofusion enchanted pickaxe.
