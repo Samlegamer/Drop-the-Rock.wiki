@@ -20,7 +20,7 @@ Make Ressource Pack with Json and Texture for the new NTP Tools :
 }
 ```
 
-assets/droptherock/models/item/adamantium_knife.json
+`assets/droptherock/models/item/adamantium_knife.json`
 ```
 {
   "parent": "item/handheld",
@@ -30,7 +30,7 @@ assets/droptherock/models/item/adamantium_knife.json
 }
 ```
 
-assets/droptherock/models/item/adamantium_mattock.json
+`assets/droptherock/models/item/adamantium_mattock.json`
 ```
 {
   "parent": "item/handheld",
@@ -72,3 +72,12 @@ Make Datapack with tags items for NTP Tools :
 	"droptherock:adamantium_mattock"]
 }
 ```
+Launch the game and...
+
+![2025-10-16_22 37 48](https://github.com/user-attachments/assets/82ff38d5-edd9-416f-ace1-b2ab95b6bc6d)
+![2025-10-16_22 38 14](https://github.com/user-attachments/assets/e41aa137-f75e-44df-838c-c70c15b90300)
+![2025-10-16_22 38 15](https://github.com/user-attachments/assets/a8607949-439f-4239-aad3-3215de8236a0)
+
+It works !
+
+For Modpack maker I recommend Paxi ([Forge](https://www.curseforge.com/minecraft/mc-mods/paxi) / [Fabric](https://www.curseforge.com/minecraft/mc-mods/paxi-fabric) / [NeoForge](https://www.curseforge.com/minecraft/mc-mods/paxi-neoforge)) for automatic adds
