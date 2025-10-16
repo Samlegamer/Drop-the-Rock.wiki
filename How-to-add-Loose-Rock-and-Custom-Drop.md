@@ -67,7 +67,7 @@ Texture `textures/item/vanilla_end_stone_loose_rock.png`
 <img width="16" height="16" alt="vanilla_end_stone_loose_rock" src="https://github.com/user-attachments/assets/d9f100cc-a59a-47fc-aeac-e16faebfb250" />
 
 Launch the game and active ressource pack custom, and it's work with Normal, Silk Touch and Lithofusion enchanted pickaxe.
-<img width="1920" height="1080" alt="2025-10-16_21 57 10" src="https://github.com/user-attachments/assets/6a1f9a28-179d-452b-9791-98187017bed8" />
+<img width="1280" height="720" alt="2025-10-16_21 57 10" src="https://github.com/user-attachments/assets/6a1f9a28-179d-452b-9791-98187017bed8" />
 <img width="1920" height="1080" alt="2025-10-16_21 57 24" src="https://github.com/user-attachments/assets/52268e85-13c7-4037-bdbc-e341890b5216" />
 <img width="1920" height="1080" alt="2025-10-16_21 57 41" src="https://github.com/user-attachments/assets/62c9a4a7-10be-4fa3-a01c-f61e84df079f" />
 
